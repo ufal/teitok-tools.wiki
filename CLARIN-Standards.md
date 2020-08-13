@@ -1,4 +1,4 @@
-	One objective of this set of tools is to provide the backbone for a set of conversion tools that make it possible to convert between the various corpus formats [recommended by CLARIN](https://www.clarin.eu/content/standards-and-formats) as well as import several other non-recommended. The scripts provided here are further supported on the [UFAL Conversion Tool](http://quest.ms.mff.cuni.cz/teitok-dev/teitok/tools/index.php?action=switchboard). Metadata conversion are a separate problem.
+One objective of this set of tools is to provide the backbone for a set of conversion tools that make it possible to convert between the various corpus formats [recommended by CLARIN](https://www.clarin.eu/content/standards-and-formats) as well as import several other non-recommended. The scripts provided here are further supported on the [UFAL Conversion Tool](http://quest.ms.mff.cuni.cz/teitok-dev/teitok/tools/index.php?action=switchboard). Metadata conversion are a separate problem.
 
 | Format | Import | Export | Status | Alternatives |
 | --- | --- | --- | --- | --- |
