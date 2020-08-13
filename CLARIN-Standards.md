@@ -1,4 +1,4 @@
-One objective of this set of tools is to provide the backbone for a set of conversion tools that make it possible to convert between the various corpus formats [recommended by CLARIN](https://www.clarin.eu/content/standards-and-formats) as well as import several other non-recommended. The scripts provided here are further supported on the [UFAL Conversion Tool](http://quest.ms.mff.cuni.cz/teitok-dev/teitok/tools/index.php?action=switchboard). Metadata conversion are a separate problem.
+One objective of this set of tools is to provide the backbone for a set of conversion tools that make it possible to convert between the various corpus formats [recommended by CLARIN](https://www.clarin.eu/content/standards-and-formats) as well as import several other non-recommended, using [TEITOK](http://www.teitok.org). The scripts provided here are further supported on the [UFAL Conversion Tool](http://quest.ms.mff.cuni.cz/teitok-dev/teitok/tools/index.php?action=switchboard). Metadata conversion are a separate problem.
 
 | Format | Import | Export | Status | Alternatives |
 | --- | --- | --- | --- | --- |
@@ -23,3 +23,16 @@ One objective of this set of tools is to provide the backbone for a set of conve
 | WordSeg | TBD | TBD | *Need to find a generic description and example* | - | 
 | XCES | TBD | TBD | *Need to find a generic description and example* | - | 
 | XHTML | - | - | - | Conversion to TEI done by pandoc |
+
+## Non-Recommended Standards with import support
+
+Apart from the recommended formats, we attempt to provide import support for various other popular corpus formats
+
+| Format | Import | Status | Alternatives |
+| --- | --- | --- | --- |
+| [Praat](https://www.fon.hum.uva.nl/praat/) | praat2tei.pl | Working but not thoroughly tested | Praat can export to other supported formats like EXMARaLDA and ELAN |
+| [EXMARaLDA](https://exmaralda.org/en/) | exb2tei.pl | Working but not thoroughly tested | EXMARaLDA provides an online [conversion tool](https://exmaralda.org/en/tei-drop-en/) |
+| [FoLiA](http://proycon.github.io/folia/) | folia2teitok.pl | Working but not thoroughly tested | FoLiA provides several [conversion tools](https://folia-tools.readthedocs.io/en/latest/) |
+| hOCR | hocr2teitok.pl | Working but not thoroughly tested | There are many other tools for hOCR out there, like [hOCR-tools](https://github.com/ocropus/hocr-tools) |
+| [PML](https://ufal.mff.cuni.cz/pml) | pml2tei.pl | Working but not thoroughly tested | |
+| [Toolbox](https://software.sil.org/toolbox/) | tbt2teitok.pl | Working but not thoroughly tested | |
