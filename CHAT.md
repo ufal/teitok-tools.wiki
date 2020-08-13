@@ -18,12 +18,12 @@ Command line options of the tool:
 
 When using heritage as a format, the tool will not output the transcription as-is, but rather convert symbols to their corresponding TEI code:
 
-* (be)cause => <ex>be</ex>cause
-* [//] => <gap type="long"/>
-* [/] => <gap type="short"/>
-* <text> => <del reason="reformulation">text</del>
-* &trunca => <del reason="truncation">trunca</del>
-* word@code => <sic n="code">word</sic>
+* (be)cause => `<ex>be</ex>cause`
+* [//] => `<gap type="long"/>`
+* [/] => `<gap type="short"/>`
+* <text> => `<del reason="reformulation">text</del>`
+* &trunca => `<del reason="truncation">trunca</del>`
+* word@code => `<sic n="code">word</sic>`
 
 The following mapping of metadata is done:
 
@@ -42,7 +42,7 @@ The following mapping of metadata is done:
 
 ### Known issues
 
-The newer CA format, which avoids symbols that might conflict with XML, has not been implemented for conversion yet. Since the new format contains symbols that XML does not like, conversion are sanitised during the conversoin
+The newer CA format, which avoids symbols that might conflict with XML, has not been implemented for conversion yet. Since the new format contains symbols that XML does not like, conversion are sanitised during the conversion
 
 ## Export
 
