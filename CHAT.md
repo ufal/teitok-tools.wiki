@@ -4,12 +4,12 @@ CHAT (.cha) is a file-format used by CHILDES / [TalkBank](https://talkbank.org/)
 
 `chat2teitok.pl`
 
-## Options
+### Options
 
 Command line options of the tool:
 
 * debug: debugging mode
-* output=: name of the output file - if empty STDOUT
+* output: name of the output file - if empty STDOUT
 * morerev: More revision statements
 * file: filename of the input
 * options:  format of the transcription (overruling what is in @Options)
