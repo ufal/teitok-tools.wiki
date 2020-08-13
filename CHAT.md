@@ -30,15 +30,15 @@ The following mapping of metadata is done:
 * @Comment => /TEI/teiHeader/notesStmt/note
 * @Title => /TEI/teiHeader/fileDesc/titleStmt/title
 * @Date => /TEI/teiHeader/fileDesc/titleStmt/date
-* @Languages => /TEI/teiHeader/profileDesc/langUsage", "language/ident
-* @Language => /TEI/teiHeader/profileDesc/langUsage", "language/ident
+* @Languages => /TEI/teiHeader/profileDesc/langUsage/language/@ident
+* @Language => /TEI/teiHeader/profileDesc/langUsage/language/@ident
 * @Location => /TEI/teiHeader/recordingStmt/recording/location
-* @Transcriber => /TEI/teiHeader/fileDesc/titleStmt/respStmt", "resp", "", "n/Transcription
-* @Creator => /TEI/teiHeader/fileDesc/titleStmt/respStmt", "resp", "", "n/Creator
-* @Types => /TEI/teiHeader/profileDesc/textClass/keywords", "term", "", "type/genre
-* @Subject => /TEI/teiHeader/profileDesc/textClass/keywords", "term", "", "type/genre
+* @Transcriber => /TEI/teiHeader/fileDesc/titleStmt/respStmt/resp[@n="Transcription"]
+* @Creator => /TEI/teiHeader/fileDesc/titleStmt/respStmt/resp[@n="Creator"]
+* @Types => /TEI/teiHeader/profileDesc/textClass/keywords/term[@type="genre"]
+* @Subject => /TEI/teiHeader/profileDesc/textClass/keywords/term[@type="genre"]
 * @Publisher => /TEI/teiHeader/fileDesc/publicationStmt/publisher
-* @PID => /TEI/teiHeader/fileDesc/publicationStmt", "idno", "", "type/handle
+* @PID => /TEI/teiHeader/fileDesc/publicationStmt/idno[@type="handle"]
 
 ### Known issues
 
