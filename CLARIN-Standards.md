@@ -31,6 +31,7 @@ Apart from the recommended formats, we attempt to provide import support for var
 | Format | Import | Status | Alternatives |
 | --- | --- | --- | --- |
 | [Praat](https://github.com/ufal/teitok-tools/wiki/Praat-TextGrid) | praat2tei.pl | Working but not thoroughly tested | Praat can export to other supported formats like EXMARaLDA and ELAN |
+| [CoNLL-U](https://github.com/ufal/teitok-tools/wiki/CoNLL-U) | conllu2teitok.pl | Working but not thoroughly tested | |
 | [EXMARaLDA](https://exmaralda.org/en/) | exb2tei.pl | Working but not thoroughly tested | EXMARaLDA provides an online [conversion tool](https://exmaralda.org/en/tei-drop-en/) |
 | [FoLiA](http://proycon.github.io/folia/) | folia2teitok.pl | Working but not thoroughly tested | FoLiA provides several [conversion tools](https://folia-tools.readthedocs.io/en/latest/) |
 | hOCR | hocr2teitok.pl | Working but not thoroughly tested | There are many other tools for hOCR out there, like [hOCR-tools](https://github.com/ocropus/hocr-tools) |
