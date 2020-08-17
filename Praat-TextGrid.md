@@ -1,4 +1,4 @@
-Tet (.textgrid) is a file-format used by [Praat](https://www.fon.hum.uva.nl/praat/). It is an XML-based format for transcribing spoken data, which encodes some metadata, speakers turns and their aligment to an audio/video file. 
+TextGrid (.textgrid) is a file-format used by [Praat](https://www.fon.hum.uva.nl/praat/). It is an XML-based format for transcribing spoken data, which encodes some metadata, speakers turns and their aligment to an audio/video file. 
 
 ## Import
 
