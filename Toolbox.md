@@ -1,4 +1,4 @@
-The Toolbox Transcript (.tbt) is a file-format used by [Toolbox/Shoebox](https://www.fon.hum.uva.nl/praat/). It is an text-based format for transcribing spoken data, which encodes some metadata, speakers turns and their aligment to an audio/video file. 
+The Toolbox Transcript (.tbt) is a file-format used by [Toolbox/Shoebox](https://software.sil.org/toolbox/). It is an text-based format for transcribing spoken data, which encodes some metadata, speakers turns and their aligment to an audio/video file. 
 
 ## Import
 
