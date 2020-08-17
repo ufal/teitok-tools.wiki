@@ -12,7 +12,7 @@ One objective of this set of tools is to provide the backbone for a set of conve
 | LAF | TBD | TBD | *Need to find a generic description and example* | 
 | MAF | TBD | TBD | *Need to find a generic description and example* | 
 | MLIF | TBD | TBD | *Need to find a generic description and example* | 
-| NLM JAITS | TBD | TBD | *Need to find a generic description and example* | 
+| NLM JATS | TBD | TBD | *Need to find a generic description and example* | 
 | PDF/A | - | - | Conversion to HTML done by pdf2html |
 | RTF | - | - | Conversion to TEI done by pandoc |
 | SemRoleML | TBD | TBD | *Need to find a generic description and example* | 
