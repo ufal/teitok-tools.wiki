@@ -2,27 +2,27 @@ One objective of this set of tools is to provide the backbone for a set of conve
 
 | Format | Import | Export | Status | Alternatives |
 | --- | --- | --- | --- | --- |
-| CES | TBD | TBD | *Need to find a generic description and example* | |
-| [CHAT](https://github.com/ufal/teitok-tools/wiki/CHAT) | chat2teitok.pl | TBD | Basic conversion is done, as well as conversion from the heritage notation format in ASCII. The newer CA standard is TBD | CLAN itself can export to other supported formats like Praat, EXMARaLDA, and ELAN |
-| DiAML | TBD | TBD | *Need to find a generic description and example* | - | 
-| DITA | TBD | TBD | *Need to find a generic description and example* | - | 
-| HTML | - | - | - | Conversion to TEI done by pandoc |
-| HyTime | TBD | TBD | *Need to find a generic description and example* | - | 
-| JATS | TBD | TBD | *Need to find a generic description and example* | - | 
-| LAF | TBD | TBD | *Need to find a generic description and example* | - | 
-| MAF | TBD | TBD | *Need to find a generic description and example* | - | 
-| MLIF | TBD | TBD | *Need to find a generic description and example* | - | 
-| NLM JAITS | TBD | TBD | *Need to find a generic description and example* | - | 
-| PDF/A | - | - | - | Conversion to HTML done by pdf2html |
-| RTF | - | - | - | Conversion to TEI done by pandoc |
-| SemRoleML | TBD | TBD | *Need to find a generic description and example* | - | 
-| SynAF | TBD | TBD | *Need to find a generic description and example* | - | 
-| TEI | - | teitok2p5.pl | Since TEITOK uses TEI, this is a light conversion, and importing is not generically possible | |
-| TimeML | TBD | TBD | *Need to find a generic description and example* | - | 
-| TMX | tmx2teitok.pl | TDB | Export is difficult since aligned data will be distributed typically in TEITOK | |
-| WordSeg | TBD | TBD | *Need to find a generic description and example* | - | 
-| XCES | TBD | TBD | *Need to find a generic description and example* | - | 
-| XHTML | - | - | - | Conversion to TEI done by pandoc |
+| CES | TBD | TBD | *Need to find a generic description and example* |
+| [CHAT](https://github.com/ufal/teitok-tools/wiki/CHAT) | chat2teitok.pl | TBD |
+| DiAML | TBD | TBD | *Need to find a generic description and example* | 
+| DITA | TBD | TBD | *Need to find a generic description and example* | 
+| HTML | - | - |  Conversion to TEI done by pandoc |
+| HyTime | TBD | TBD | *Need to find a generic description and example* | 
+| JATS | TBD | TBD | *Need to find a generic description and example* | 
+| LAF | TBD | TBD | *Need to find a generic description and example* | 
+| MAF | TBD | TBD | *Need to find a generic description and example* | 
+| MLIF | TBD | TBD | *Need to find a generic description and example* | 
+| NLM JAITS | TBD | TBD | *Need to find a generic description and example* | 
+| PDF/A | - | - | Conversion to HTML done by pdf2html |
+| RTF | - | - | Conversion to TEI done by pandoc |
+| SemRoleML | TBD | TBD | *Need to find a generic description and example* | 
+| SynAF | TBD | TBD | *Need to find a generic description and example* |
+| TEI | - | teitok2p5.pl | Since TEITOK uses TEI, this is a light conversion, and importing is not generically possible | 
+| TimeML | TBD | TBD | *Need to find a generic description and example* | 
+| TMX | tmx2teitok.pl | TDB | Export is difficult since aligned data will be distributed typically in TEITOK | 
+| WordSeg | TBD | TBD | *Need to find a generic description and example* |  
+| XCES | TBD | TBD | *Need to find a generic description and example* |  
+| XHTML | - | - | Conversion to TEI done by pandoc |
 
 ## Non-Recommended Standards with import support
 
