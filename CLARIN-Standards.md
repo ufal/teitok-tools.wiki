@@ -1,7 +1,7 @@
 One objective of this set of tools is to provide the backbone for a set of conversion tools that make it possible to convert between the various corpus formats [recommended by CLARIN](https://www.clarin.eu/content/standards-and-formats) as well as import several other non-recommended, using [TEITOK](http://www.teitok.org). The scripts provided here are further supported on the [UFAL Conversion Tool](http://quest.ms.mff.cuni.cz/teitok-dev/teitok/tools/index.php?action=convert), and can be used directly for NLP tagging in the [TEITOK Tagging Tool](http://quest.ms.mff.cuni.cz/teitok-dev/teitok/tools/index.php?action=switchboard). Metadata conversion are a separate problem.
 
-| Format | Import | Export | Status | Alternatives |
-| --- | --- | --- | --- | --- |
+| Format | Import | Export | Status | 
+| --- | --- | --- | --- | 
 | CES | TBD | TBD | *Need to find a generic description and example* |
 | [CHAT](https://github.com/ufal/teitok-tools/wiki/CHAT) | chat2teitok.pl | TBD |
 | DiAML | TBD | TBD | *Need to find a generic description and example* | 
