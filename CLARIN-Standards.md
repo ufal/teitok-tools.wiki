@@ -35,5 +35,5 @@ Apart from the recommended formats, we attempt to provide import support for var
 | [EXMARaLDA](https://exmaralda.org/en/) | exb2tei.pl | - | Working but not thoroughly tested | EXMARaLDA provides an online [conversion tool](https://exmaralda.org/en/tei-drop-en/) |
 | [FoLiA](http://proycon.github.io/folia/) | folia2teitok.pl | -| Working but not thoroughly tested | 
 | hOCR | hocr2teitok.pl | TDB | Working but not thoroughly tested | 
-| [PML](https://ufal.mff.cuni.cz/pml) | pml2tei.pl | TDB | Working but not thoroughly tested |
+| [PML](https://github.com/ufal/teitok-tools/wiki/Prague-Mark-up-Language) | pml2tei.pl | TDB | Working but not thoroughly tested |
 | [Toolbox](https://software.sil.org/toolbox/) | tbt2teitok.pl | - | Working but not thoroughly tested |
