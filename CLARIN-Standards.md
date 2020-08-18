@@ -3,7 +3,7 @@ One objective of this set of tools is to provide the backbone for a set of conve
 | Format | Import | Export | Status | 
 | --- | --- | --- | --- | 
 | CES | TBD | TBD | *Need to find a generic description and example* |
-| [CHAT](https://github.com/ufal/teitok-tools/wiki/CHAT) | chat2teitok.pl | TBD | Only legacy transcriptions get converted properly |
+| [CHAT](https://github.com/ufal/teitok-tools/wiki/CHAT) | chat2teitok.pl | TBD | Only legacy transcriptions get converted fully |
 | DiAML | TBD | TBD | *Need to find a generic description and example* | 
 | DITA | TBD | TBD | *Need to find a generic description and example* | 
 | HTML | - | - |  Conversion to TEI done by pandoc |
