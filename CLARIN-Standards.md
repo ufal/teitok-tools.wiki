@@ -38,3 +38,4 @@ Apart from the recommended formats, we attempt to provide import support for var
 | [PML](https://github.com/ufal/teitok-tools/wiki/Prague-Mark-up-Language) | pml2tei.pl | TDB | Working but not thoroughly tested |
 | [Brat](https://github.com/ufal/teitok-tools/wiki/Brat) | brat2teitok.pl | - | Working but not thoroughly tested |
 | [Toolbox](https://github.com/ufal/teitok-tools/wiki/Toolbox) | tbt2teitok.pl | - | Working but not thoroughly tested |
+| [Transcriber](https://github.com/ufal/teitok-tools/wiki/Transcriber) | trs2teitok.pl | - | Working but not thoroughly tested |
