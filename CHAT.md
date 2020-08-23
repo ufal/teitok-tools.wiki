@@ -46,4 +46,4 @@ The newer CA format, which avoids symbols that might conflict with XML, has not 
 
 ## Export
 
-No export has been provided as of yet. For the moment, export is done via [TEICorpo](http://ct3.ortolang.fr/teicorpo/teicorpo.jar)
+No export has been provided as of yet. For the moment, export is done via [TEICorpo](http://ct3.ortolang.fr/teicorpo/)
