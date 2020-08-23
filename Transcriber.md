@@ -23,4 +23,4 @@ The format does not really specify what the synchronisation elements are synchin
 
 ## Export
 
-No export has been provided as of yet. For the moment, export is done via [TEICorpo](http://ct3.ortolang.fr/teicorpo/)
+No export has been provided as of yet. 
