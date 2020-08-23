@@ -17,7 +17,7 @@ One objective of this set of tools is to provide the backbone for a set of conve
 | RTF | - | - | Conversion to TEI done by pandoc |
 | SemRoleML | TBD | TBD | *Need to find a generic description and example* | 
 | SynAF | TBD | TBD | *Need to find a generic description and example* |
-| TEI | - | teitok2p5.pl | Since TEITOK uses TEI, this is a light conversion, and importing is not generically possible | 
+| TEI | - | teitok2p5.pl | Since TEITOK uses TEI, exporting is a light conversion, and importing is not generically possible | 
 | TimeML | TBD | TBD | *Need to find a generic description and example* | 
 | [TMX](https://github.com/ufal/teitok-tools/wiki/Translation-Memory-eXchange) | tmx2teitok.pl | TDB | Export is difficult since aligned data will be distributed typically in TEITOK | 
 | WordSeg | TBD | TBD | *Need to find a generic description and example* |  
